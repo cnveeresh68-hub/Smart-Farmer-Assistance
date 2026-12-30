@@ -1,0 +1,57 @@
+export type Lang = "en" | "kn" | "hi";
+export const translations: Record<Lang, Record<string, string>> = {
+  en: {
+    app:"Smart Farmer Assistance", subtitle:"Practical digital support for better farming",
+    dashboard:"Dashboard", doctor:"AI Crop Doctor", crops:"District Crops", calendar:"Crop Calendar",
+    weather:"Weather", market:"Market Prices", guide:"Disease Guide", welcome:"Welcome to your farm dashboard",
+    scanTitle:"AI Crop Disease Scanner", scanDesc:"Upload a clear leaf or whole-plant photo for an AI-assisted assessment.",
+    upload:"Choose crop photo", scan:"Analyze photo", analyzing:"Analyzing image…", cropHint:"Crop (optional)",
+    choose:"Choose a crop", healthy:"Healthy", disease:"Possible disease", uncertain:"Uncertain result",
+    confidence:"Visual confidence", observations:"Visual observations", causes:"Possible causes",
+    actions:"Recommended actions", prevention:"Prevention", medicine:"Medicine / Spray dose",
+    help:"When to seek expert help", diagnosisLabel:"Diagnosis", listen:"Listen", stop:"Stop", translating:"Translating…",
+    warning:"AI results are preliminary, not a laboratory diagnosis. Confirm important decisions with a local agricultural officer.",
+    district:"Important crops in Karnataka", season:"Season", water:"Water need", districts:"Major districts",
+    calendarTitle:"Seasonal crop calendar", marketTitle:"Market information", marketNote:"Live prices are not connected. Verify with APMC/eNAM.",
+    weatherNote:"Connect a weather API to show live forecasts.",
+    uploadHint:"JPG, PNG or WEBP • Maximum 8 MB", error:"Something went wrong. Please try again.",
+    signIn:"Sign in", signOut:"Sign out", email:"Email", password:"Password", name:"Name", register:"Create account",
+    history:"Recent scans", noHistory:"Your saved scans will appear here after signing in."
+  },
+  kn: {
+    app:"ಸ್ಮಾರ್ಟ್ ರೈತ ಸಹಾಯ", subtitle:"ಉತ್ತಮ ಕೃಷಿಗಾಗಿ ಡಿಜಿಟಲ್ ನೆರವು",
+    dashboard:"ಮುಖಪುಟ", doctor:"AI ಬೆಳೆ ವೈದ್ಯ", crops:"ಜಿಲ್ಲೆಯ ಬೆಳೆಗಳು", calendar:"ಬೆಳೆ ಕ್ಯಾಲೆಂಡರ್",
+    weather:"ಹವಾಮಾನ", market:"ಮಾರುಕಟ್ಟೆ ಬೆಲೆ", guide:"ರೋಗ ಮಾರ್ಗದರ್ಶಿ", welcome:"ನಿಮ್ಮ ಕೃಷಿ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗೆ ಸ್ವಾಗತ",
+    scanTitle:"AI ಬೆಳೆ ರೋಗ ಪತ್ತೆ", scanDesc:"AI ಸಹಾಯಿತ ಪರಿಶೀಲನೆಗಾಗಿ ಎಲೆ ಅಥವಾ ಸಸ್ಯದ ಸ್ಪಷ್ಟ ಚಿತ್ರ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.",
+    upload:"ಬೆಳೆ ಚಿತ್ರ ಆಯ್ಕೆಮಾಡಿ", scan:"ಚಿತ್ರ ಪರಿಶೀಲಿಸಿ", analyzing:"ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…", cropHint:"ಬೆಳೆ (ಐಚ್ಛಿಕ)",
+    choose:"ಬೆಳೆ ಆಯ್ಕೆಮಾಡಿ", healthy:"ಆರೋಗ್ಯಕರ", disease:"ಸಂಭಾವ್ಯ ರೋಗ", uncertain:"ಖಚಿತವಿಲ್ಲದ ಫಲಿತಾಂಶ",
+    confidence:"ದೃಶ್ಯ ವಿಶ್ವಾಸ", observations:"ಕಾಣುವ ಲಕ್ಷಣಗಳು", causes:"ಸಂಭಾವ್ಯ ಕಾರಣಗಳು",
+    actions:"ಶಿಫಾರಸು ಕ್ರಮಗಳು", prevention:"ತಡೆಗಟ್ಟುವಿಕೆ", medicine:"ಔಷಧಿ / ಸಿಂಪಡಣೆ ಪ್ರಮಾಣ",
+    help:"ತಜ್ಞರ ಸಹಾಯ ಯಾವಾಗ", diagnosisLabel:"ರೋಗ ನಿರ್ಣಯ", listen:"ಕೇಳಿ", stop:"ನಿಲ್ಲಿಸಿ", translating:"ಅನುವಾದಿಸಲಾಗುತ್ತಿದೆ…",
+    warning:"AI ಫಲಿತಾಂಶ ಪ್ರಾಥಮಿಕ ಮಾಹಿತಿ ಮಾತ್ರ. ಮುಖ್ಯ ನಿರ್ಧಾರಗಳಿಗೆ ಸ್ಥಳೀಯ ಕೃಷಿ ಅಧಿಕಾರಿಯ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+    district:"ಕರ್ನಾಟಕದ ಪ್ರಮುಖ ಬೆಳೆಗಳು", season:"ಋತು", water:"ನೀರಿನ ಅವಶ್ಯಕತೆ", districts:"ಪ್ರಮುಖ ಜಿಲ್ಲೆಗಳು",
+    calendarTitle:"ಋತುಮಾನ ಬೆಳೆ ಕ್ಯಾಲೆಂಡರ್", marketTitle:"ಮಾರುಕಟ್ಟೆ ಮಾಹಿತಿ", marketNote:"ನೇರ ಬೆಲೆ ಸಂಪರ್ಕವಿಲ್ಲ. APMC/eNAM ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+    weatherNote:"ನೇರ ಹವಾಮಾನಕ್ಕಾಗಿ API ಸಂಪರ್ಕಿಸಿ.",
+    uploadHint:"JPG, PNG ಅಥವಾ WEBP • ಗರಿಷ್ಠ 8 MB", error:"ದೋಷ ಸಂಭವಿಸಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    signIn:"ಲಾಗಿನ್", signOut:"ಲಾಗ್ ಔಟ್", email:"ಇಮೇಲ್", password:"ಪಾಸ್‌ವರ್ಡ್", name:"ಹೆಸರು", register:"ಖಾತೆ ರಚಿಸಿ",
+    history:"ಇತ್ತೀಚಿನ ಸ್ಕ್ಯಾನ್‌ಗಳು", noHistory:"ಲಾಗಿನ್ ಮಾಡಿದ ನಂತರ ಸ್ಕ್ಯಾನ್‌ಗಳು ಕಾಣಿಸುತ್ತವೆ."
+  },
+  hi: {
+    app:"स्मार्ट किसान सहायता", subtitle:"बेहतर खेती के लिए डिजिटल सहायता",
+    dashboard:"डैशबोर्ड", doctor:"AI फसल डॉक्टर", crops:"जिला फसलें", calendar:"फसल कैलेंडर",
+    weather:"मौसम", market:"बाजार भाव", guide:"रोग मार्गदर्शिका", welcome:"आपके फार्म डैशबोर्ड में स्वागत है",
+    scanTitle:"AI फसल रोग स्कैनर", scanDesc:"AI जांच के लिए पत्ती या पौधे की स्पष्ट तस्वीर अपलोड करें।",
+    upload:"फसल तस्वीर चुनें", scan:"तस्वीर जांचें", analyzing:"विश्लेषण हो रहा है…", cropHint:"फसल (वैकल्पिक)",
+    choose:"फसल चुनें", healthy:"स्वस्थ", disease:"संभावित रोग", uncertain:"अनिश्चित परिणाम",
+    confidence:"दृश्य विश्वास", observations:"दिखने वाले लक्षण", causes:"संभावित कारण",
+    actions:"सुझाए गए कदम", prevention:"बचाव", medicine:"दवा / स्प्रे खुराक",
+    help:"विशेषज्ञ की मदद कब", diagnosisLabel:"रोग निदान", listen:"सुनें", stop:"रोकें", translating:"अनुवाद हो रहा है…",
+    warning:"AI परिणाम प्रारंभिक हैं। महत्वपूर्ण निर्णयों के लिए स्थानीय कृषि अधिकारी से पुष्टि करें।",
+    district:"कर्नाटक की प्रमुख फसलें", season:"मौसम", water:"पानी की जरूरत", districts:"प्रमुख जिले",
+    calendarTitle:"मौसमी फसल कैलेंडर", marketTitle:"बाजार जानकारी", marketNote:"लाइव भाव जुड़े नहीं हैं। APMC/eNAM पर जांचें।",
+    weatherNote:"लाइव पूर्वानुमान के लिए मौसम API जोड़ें।",
+    uploadHint:"JPG, PNG या WEBP • अधिकतम 8 MB", error:"कुछ गलत हुआ। फिर कोशिश करें।",
+    signIn:"साइन इन", signOut:"साइन आउट", email:"ईमेल", password:"पासवर्ड", name:"नाम", register:"खाता बनाएं",
+    history:"हाल के स्कैन", noHistory:"साइन इन के बाद स्कैन यहां दिखेंगे।"
+  }
+};
