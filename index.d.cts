@@ -1,4 +1,3 @@
-import * as z from "./external.cjs";
-export * from "./external.cjs";
-export { z };
-export default z;
+import z4 from "./classic/index.cjs";
+export * from "./classic/index.cjs";
+export default z4;
